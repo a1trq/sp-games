@@ -4,11 +4,11 @@
 
 SP Game's is a small Windows program. Pick a game, press Play: it closes every other program on your PC, starts the game, and when you quit it opens everything again exactly as it was. It never touches the game itself or its anti-cheat.
 
-**A new version is on its way. The download will be back here soon.** · [العربية](README.ar.md)
+[**Download the latest version**](../../releases/latest) · [العربية](README.ar.md)
 
 ![Game mode](docs/screenshots/session.png)
 
-## What it does
+## What the free app does
 
 - Finds your games on Steam, Epic Games, GOG, Ubisoft Connect, EA app, Battle.net, Rockstar, Riot and Xbox. Any other game can be added by picking its `.exe`.
 - Closes every program and folder window before the game starts, and reopens them afterwards (browsers come back with their tabs).
@@ -16,22 +16,29 @@ SP Game's is a small Windows program. Pick a game, press Play: it closes every o
 - Asks before closing a program with unsaved work.
 - A safety net: if the program itself is closed or crashes during a session, everything still comes back.
 - After each session it checks that everything it closed is running again and tells you if something is not.
-- Clear cache: temporary files and GPU shader caches, in one click or before every game.
 - 16 languages: English, العربية, Español, Français, Deutsch, Italiano, Português, Русский, Türkçe, Polski, Bahasa Indonesia, Tiếng Việt, 中文, 日本語, 한국어, हिन्दी.
 
 The full list of 97 features is in [docs/FEATURES.md](docs/FEATURES.md).
 
 ![Settings](docs/screenshots/settings.png)
 
-## Extreme mode (paid)
+## Paid features
 
-Extreme mode goes further for the most free memory: it also closes the taskbar and desktop, pauses background services and Windows extras, and shrinks the memory of the programs that stay open. Everything is restored after the game.
+Each feature has its own key, so you only pay for what you want. Everything is put back after the game.
 
-It is unlocked with a key made for one PC. Get one from the Telegram bot: [@SPGamesKeys_bot](https://t.me/SPGamesKeys_bot).
+| Feature | What it does |
+|---|---|
+| **Memory cleaner** | Shrinks the memory of the programs that stay open (Discord, Steam), clears temporary files and GPU shader caches, cleans standby memory. |
+| **Pause services** | Pauses Windows Update, search, printing, sync and other programs' background services while you play. |
+| **Close taskbar & desktop** | Closes the taskbar, the desktop and Windows extras (Start menu, Search, Widgets). |
+| **Guard** | Closes any program that starts by itself while you play. |
+| **Everything (Extreme)** | All four together, for less. |
+
+A key is made for one PC and can be moved to a new PC. Prices, a free trial and the keys are in the Telegram bot: [@SPGamesKeys_bot](https://t.me/SPGamesKeys_bot).
 
 ## Install
 
-1. Download `SP-Games-1.0.0.zip` from [Releases](../../releases/latest) and unzip it.
+1. Download `SP-Games-1.1.0.zip` from [Releases](../../releases/latest) and unzip it.
 2. Double-click `SPGames.exe`. There is nothing to install.
 3. Windows may show **"Windows protected your PC"** because the file is new and not signed. Click **More info**, then **Run anyway**.
 
