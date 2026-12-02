@@ -1,0 +1,24 @@
+# Publishes a release when a version tag (v1.0.0) is pushed: the zip in download/ becomes the download.
+name: release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ver="${GITHUB_REF_NAME#v}"
+          gh release create "$GITHUB_REF_NAME" "download/SP-Games-$ver.zip" \
+            --title "SP Game's $ver" \
+            --notes "Download **SP-Games-$ver.zip**, unzip it and double-click **SPGames.exe**. Nothing to install. Windows 10 or 11 (64-bit).
+
+          Windows may show \"Windows protected your PC\" because the file is new and not signed: click **More info**, then **Run anyway**.
+
+          The full list of features is in docs/FEATURES.md."
