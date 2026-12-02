@@ -1,6 +1,6 @@
 # SP Game's — feature list (v1.0.0)
 
-97 features. Every one is in the code of this release.
+100 features. Every one is in the code of this release.
 
 ## Game library
 1. Finds **Steam** games in every library folder
@@ -106,6 +106,9 @@
 95. Clear cache: one click removes temporary files and the DirectX/NVIDIA/AMD/Intel shader caches (and, if you ask, the thumbnail cache and the Recycle Bin); a file in use is skipped. It never touches event logs, Prefetch, your files or your settings
 96. Optional: clear those caches automatically before every game starts
 97. After every session the program checks that each program and service it closed is running again, writes the answer to the log and tells you if something did not come back
+98. A free crosshair in the middle of the screen: 60 ready-made shapes and 11 kinds you can tune (colour, length, thickness, gap, outline, centre dot, opacity, position)
+99. A short code to share your crosshair with friends and use theirs
+100. A see-through window that never touches the game and lets every click through; shown only while playing or always, Ctrl+Shift+X hides it
 
 ## Tested / not yet tested
 

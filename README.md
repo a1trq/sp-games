@@ -14,11 +14,12 @@ SP Game's is a small Windows program. Pick a game, press Play: it closes every o
 - Closes every program and folder window before the game starts, and reopens them afterwards (browsers come back with their tabs).
 - A keep list for the programs you want to stay open, with Discord as a one-click option.
 - Asks before closing a program with unsaved work.
+- A free crosshair in the middle of the screen: 60 ready-made shapes, your own design, and a short code to share it. It is a separate see-through window and never touches the game.
 - A safety net: if the program itself is closed or crashes during a session, everything still comes back.
 - After each session it checks that everything it closed is running again and tells you if something is not.
 - 16 languages: English, العربية, Español, Français, Deutsch, Italiano, Português, Русский, Türkçe, Polski, Bahasa Indonesia, Tiếng Việt, 中文, 日本語, 한국어, हिन्दी.
 
-The full list of 97 features is in [docs/FEATURES.md](docs/FEATURES.md).
+The full list of 100 features is in [docs/FEATURES.md](docs/FEATURES.md).
 
 ![Settings](docs/screenshots/settings.png)
 
@@ -38,7 +39,7 @@ A key is made for one PC and can be moved to a new PC. Prices, a free trial and 
 
 ## Install
 
-1. Download `SP-Games-1.1.0.zip` from [Releases](../../releases/latest) and unzip it.
+1. Download `SP-Games-1.2.0.zip` from [Releases](../../releases/latest) and unzip it.
 2. Double-click `SPGames.exe`. There is nothing to install.
 3. Windows may show **"Windows protected your PC"** because the file is new and not signed. Click **More info**, then **Run anyway**.
 
