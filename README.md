@@ -39,7 +39,7 @@ A key is made for one PC and can be moved to a new PC. Prices, a free trial and 
 
 ## Install
 
-1. Download `SP-Games-1.2.0.zip` from [Releases](../../releases/latest) and unzip it.
+1. Download `SP-Games-1.2.1.zip` from [Releases](../../releases/latest) and unzip it.
 2. Double-click `SPGames.exe`. There is nothing to install.
 3. Windows may show **"Windows protected your PC"** because the file is new and not signed. Click **More info**, then **Run anyway**.
 
